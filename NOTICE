@@ -1,0 +1,13 @@
+SumnerElSahili (standalone package)
+Copyright 2026 Sky (GitHub: ChironTheCentaur)
+
+The original work in this package (SumnerFC/, SumnerElSahili.lean, check.py, AxiomAudit.lean, PlantedSorry.lean,
+controls/) is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+`Digraph.IsTournament`, `IsOrientation`, `Hom` and their notation in SumnerFC/Defs.lean, `IsOrientedTree` and
+`Embeds` in SumnerFC/Statement.lean, and the statement of `sumner_conjecture.variants.el_sahili` are copied verbatim
+from google-deepmind/formal-conjectures (FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean and the
+files it imports, commit ea8e3e19), Copyright The Formal Conjectures Authors, licensed under the Apache License,
+Version 2.0.
+
+Mathlib and the Lean toolchain packages are fetched at build time and are not included.
