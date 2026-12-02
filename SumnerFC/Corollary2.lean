@@ -1,4 +1,8 @@
-import SumnerFC.Oriented
+module
+
+public import SumnerFC.Oriented
+
+@[expose] public section
 
 /-!
 # El Sahili's Corollary 2: the `3n − 3` bound, by choice of root and of converse
@@ -276,3 +280,5 @@ theorem exists_realizes (hG : G.IsTournament) (A : OutTree α) (adj : α → α 
 end OutTree
 
 end SumnerFC
+
+end

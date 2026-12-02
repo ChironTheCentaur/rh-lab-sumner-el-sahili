@@ -1,7 +1,11 @@
-import SumnerFC.Defs
-import Mathlib.Data.List.Permutation
-import Mathlib.Data.Finset.Max
-import Mathlib.Order.Interval.Finset.Nat
+module
+
+public import SumnerFC.Defs
+public import Mathlib.Data.List.Permutation
+public import Mathlib.Data.Finset.Max
+public import Mathlib.Order.Interval.Finset.Nat
+
+@[expose] public section
 
 /-!
 # Median orders of tournaments and the feedback property
@@ -224,3 +228,5 @@ theorem exists_localMedian [Fintype V] [DecidableEq V] [Inhabited V] (hG : G.IsT
       omega
 
 end SumnerFC
+
+end

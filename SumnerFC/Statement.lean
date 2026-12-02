@@ -1,6 +1,10 @@
-import SumnerFC.Defs
-import SumnerFC.TreeGlue
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import SumnerFC.Defs
+public import SumnerFC.TreeGlue
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+
+@[expose] public section
 
 /-!
 # `IsOrientedTree` and `Embeds`, copied from formal-conjectures
@@ -42,3 +46,5 @@ theorem sumner_conjecture.variants.el_sahili (n : ℕ) (hn : 2 ≤ n)
   exact SumnerFC.embeds_of_isTree D hT hor hn G hV.ge hG
 
 end SumnerUniversalTournamentConjecture
+
+end

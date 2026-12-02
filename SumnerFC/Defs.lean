@@ -1,8 +1,12 @@
-import Mathlib.Combinatorics.Digraph.Basic
-import Mathlib.Combinatorics.Digraph.Orientation
-import Mathlib.Combinatorics.SimpleGraph.Basic
-import Mathlib.Combinatorics.SimpleGraph.Finite
-import Mathlib.Data.Fintype.Card
+module
+
+public import Mathlib.Combinatorics.Digraph.Basic
+public import Mathlib.Combinatorics.Digraph.Orientation
+public import Mathlib.Combinatorics.SimpleGraph.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Finite
+public import Mathlib.Data.Fintype.Card
+
+@[expose] public section
 
 /-!
 # Tournament, orientation and digraph homomorphism, copied from formal-conjectures
@@ -52,3 +56,5 @@ noncomputable instance (D : Digraph V) (D' : Digraph W) [DecidableRel D.Adj] [De
   Fintype.ofInjective (fun f => f.toFun) (fun f g h => by cases f; cases g; congr)
 
 end Digraph
+
+end

@@ -1,0 +1,71 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: El Sahili's 3n - 3 Bound for Sumner's Universal Tournament Conjecture
+  description: Complete Lean 4 / Mathlib formalization of El Sahili's (2004) theorem that every tournament
+    on 3n - 3 vertices contains every oriented tree on n ≥ 2 vertices (SumnerUniversalTournamentConjecture.sumner_conjecture.variants.el_sahili
+    in google-deepmind/formal-conjectures). The proof formalizes the Havet–Thomassé / El Sahili median-order
+    decomposition and greedy embedding of oriented trees into tournaments.
+  authors:
+  - Skyler Niedzielski
+  license: Apache-2.0
+  responsible_maintainers:
+  - Skyler Niedzielski
+classification:
+  arxiv:
+  - math.CO
+  msc2020:
+  - 05C20
+  - 05C05
+sources:
+- title: Trees in tournaments
+  authors:
+  - Amine El Sahili
+  type: paper
+  location: J. Combin. Theory Ser. B 92(1) (2004), 183-187
+  relationship: formalizes
+  author_endorsement: not-contacted
+  note: Proves that every tournament on 3n - 3 vertices is n-universal for oriented trees.
+completeness:
+  scope: partial
+  note: Formalizes El Sahili's 3n - 3 theorem (sumner_conjecture.variants.el_sahili). Sumner's full 2n
+    - 2 conjecture (open in general) and Kühn–Mycroft–Osthus for large n are not claimed in this entry.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+  - method: agent
+    models:
+    - Claude Opus
+    - Gemini
+    framework: Antigravity agentic Lean 4 workflow
+    tool_setup: Human-directed AI proof-engineering workflow using Lean 4.35.0, Mathlib, verbatim statement-matching
+      audits against google-deepmind/formal-conjectures, and local axiom audits.
+    cost:
+      wall_time: not tracked
+      spend_usd: subscription-based
+      hardware: local machine
+    prompting_notes: Formalized median orders of finite tournaments, out-degree/in-degree balance on intervals,
+      and inductive tree-decomposition / gluing embeddings.
+  spend_usd: subscription-based
+  notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
+    formalization, with automated statement-fidelity and axiom checks.
+fidelity:
+  divergences: None relative to FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean;
+    all definitions and the theorem statement match verbatim.
+review:
+  status: self-assessed
+  reviewers:
+  - Skyler Niedzielski
+  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
+    cleanly under Lean 4.35.0, and audited with #print axioms.'
+alignment:
+  namespace: SumnerUniversalTournamentConjecture
+  statements:
+  - source: El Sahili (2004), 3n - 3 bound for oriented trees in tournaments
+    lean: SumnerUniversalTournamentConjecture.sumner_conjecture.variants.el_sahili
+    module: SumnerFC.Statement
+    status: proved
+    note: Verbatim match to FormalConjectures.
+acknowledgements: Built on Lean 4, Mathlib, and problem statements from google-deepmind/formal-conjectures.

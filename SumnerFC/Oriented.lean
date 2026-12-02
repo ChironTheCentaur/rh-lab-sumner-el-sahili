@@ -1,4 +1,8 @@
-import SumnerFC.Branching
+module
+
+public import SumnerFC.Branching
+
+@[expose] public section
 
 /-!
 # El Sahili's Theorem 1: well-rooted oriented trees in median orders
@@ -516,3 +520,5 @@ theorem exists_embedding_oriented [Fintype V] [DecidableEq V] (hG : G.IsTourname
 end OutTree
 
 end SumnerFC
+
+end

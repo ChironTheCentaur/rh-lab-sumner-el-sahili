@@ -1,7 +1,9 @@
-import SumnerFC.Defs
-import SumnerFC.Statement
-import SumnerFC.MedianOrder
-import SumnerFC.Branching
-import SumnerFC.Oriented
-import SumnerFC.Corollary2
-import SumnerFC.TreeGlue
+module
+
+public import SumnerFC.Defs
+public import SumnerFC.Statement
+public import SumnerFC.MedianOrder
+public import SumnerFC.Branching
+public import SumnerFC.Oriented
+public import SumnerFC.Corollary2
+public import SumnerFC.TreeGlue

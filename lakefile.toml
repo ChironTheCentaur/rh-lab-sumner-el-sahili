@@ -16,3 +16,6 @@ rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 name = "SumnerElSahili"
 roots = ["SumnerElSahili"]
 globs = ["SumnerElSahili", "SumnerFC", "SumnerFC.+"]
+
+[[lean_lib]]
+name = "Palomar"

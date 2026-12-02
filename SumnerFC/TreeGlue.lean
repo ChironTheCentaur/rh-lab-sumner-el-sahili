@@ -1,5 +1,9 @@
-import SumnerFC.Corollary2
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import SumnerFC.Corollary2
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+
+@[expose] public section
 
 /-!
 # From formal-conjectures' oriented trees to `OutTree`: rung E5
@@ -148,3 +152,5 @@ theorem embeds_of_isTree {W : Type*} [Fintype W] [DecidableEq W] (D : Digraph W)
     exact hinj (by simp [hAT]) (by simp [hAT]) hxy
 
 end SumnerFC
+
+end

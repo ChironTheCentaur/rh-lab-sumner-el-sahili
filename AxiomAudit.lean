@@ -1,4 +1,8 @@
-import SumnerElSahili
+module
+
+public import SumnerElSahili
+
+@[expose] public section
 
 #print axioms SumnerFC.fwd_append_perm
 #print axioms SumnerFC.fwd_move
@@ -56,3 +60,5 @@ import SumnerElSahili
 #print axioms SumnerFC.TreeRoot.adj_eq_par
 #print axioms SumnerFC.embeds_of_isTree
 #print axioms SumnerUniversalTournamentConjecture.sumner_conjecture.variants.el_sahili
+
+end

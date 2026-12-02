@@ -1,4 +1,8 @@
-import SumnerFC.MedianOrder
+module
+
+public import SumnerFC.MedianOrder
+
+@[expose] public section
 
 /-!
 # El Sahili's Proposition 1 and Corollary 1: branchings in median orders
@@ -381,3 +385,5 @@ theorem OutTree.exists_inEmbedding_of_finset [DecidableEq V] {α : Type*} [Decid
     exact hfarc x hx hxr
 
 end SumnerFC
+
+end

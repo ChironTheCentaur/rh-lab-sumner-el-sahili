@@ -1,1 +1,3 @@
-import SumnerFC
+module
+
+public import SumnerFC
