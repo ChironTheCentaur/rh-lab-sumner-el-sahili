@@ -52,14 +52,14 @@ automation:
   notes: Directed and maintained by Skyler Niedzielski using AI coding agents for proof search and Lean
     formalization, with automated statement-fidelity and axiom checks.
 fidelity:
-  divergences: None relative to FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean;
-    all definitions and the theorem statement match verbatim.
+  divergences: None relative to FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean at
+    commit ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8; all definitions and the theorem statement match verbatim.
 review:
   status: self-assessed
   reviewers:
   - Skyler Niedzielski
-  notes: 'All target theorems were checked verbatim against google-deepmind/formal-conjectures, compiled
-    cleanly under Lean 4.35.0, and audited with #print axioms.'
+  notes: 'Target theorem checked verbatim against google-deepmind/formal-conjectures at commit ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8,
+    compiled cleanly under Lean 4.35.0, and audited with #print axioms.'
 alignment:
   namespace: SumnerUniversalTournamentConjecture
   statements:
@@ -69,3 +69,8 @@ alignment:
     status: proved
     note: Verbatim match to FormalConjectures.
 acknowledgements: Built on Lean 4, Mathlib, and problem statements from google-deepmind/formal-conjectures.
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/blob/ea8e3e198ded6fc73efb7f5653b74b28ac4ae1a8/FormalConjectures/Wikipedia/SumnerUniversalTournamentConjecture.lean
+  relationship: builds-on
+  note: Reproduces `Digraph.IsTournament`, `IsOrientation`, `Hom`, `IsOrientedTree`, `Embeds`, and `sumner_conjecture.variants.el_sahili`
+    verbatim.
